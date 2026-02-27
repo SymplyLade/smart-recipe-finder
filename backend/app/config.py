@@ -35,7 +35,7 @@ class Settings(BaseSettings):
     SMTP_ENABLED: bool = False
 
     # Frontend URL (for password reset link)
-    FRONTEND_URL: str = "http://localhost:5173"
+    FRONTEND_URL: str = "https://smart-recipe-finder-bhsd.vercel.app"
 
     # Password reset token expiry (minutes)
     RESET_TOKEN_EXPIRE_MINUTES: int = 30

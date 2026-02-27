@@ -1,5 +1,5 @@
-const DEFAULT_AUTH_API_BASE = "http://localhost:8000/api/auth";
-const DEFAULT_RECIPE_API_BASE = "http://localhost:8000/api/data";
+const DEFAULT_AUTH_API_BASE = "https://smart-recipe-finder-1.onrender.com/api/auth";
+const DEFAULT_RECIPE_API_BASE = "https://smart-recipe-finder-1.onrender.com/api/data";
 
 export const AUTH_API_BASE =
   (import.meta.env.VITE_AUTH_API_BASE || DEFAULT_AUTH_API_BASE).replace(/\/+$/, "");
